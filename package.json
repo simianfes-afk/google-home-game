@@ -1,0 +1,13 @@
+
+{
+  "name": "google-home-game",
+  "version": "1.0.0",
+  "description": "Jeu vocal Google Home",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
